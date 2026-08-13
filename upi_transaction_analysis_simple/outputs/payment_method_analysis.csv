@@ -1,0 +1,4 @@
+payment_method,transaction_count,average_transaction_value
+UPI,2762,924.76
+QR,1486,905.58
+Intent,752,862.49
